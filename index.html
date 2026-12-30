@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#f5f6f0">
+	<meta name="description" content="A calmer way to care for your health: personalized plans, meal ideas, medication reminders, and support in one place.">
+	<title>Carefit — Health that fits your life</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="topbar">
+		<div class="wrap nav">
+			<a class="brand" href="#home" aria-label="Carefit home">
+				<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7.5-4.35-7.5-10.1A4.35 4.35 0 0 1 12 7.25a4.35 4.35 0 0 1 7.5 2.65C19.5 15.65 12 20 12 20Z" stroke="currentColor" stroke-width="1.8"/><path d="M7.7 12h2.7l1.25-2.5 2.05 5 1.15-2.5h1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+				Carefit
+			</a>
+			<nav class="nav-links" aria-label="Main navigation">
+				<a href="#tools">Your toolkit</a>
+				<a href="#assistant">Health assistant</a>
+				<a href="#about">Our approach</a>
+			</nav>
+			<div class="nav-actions">
+				<button class="login-link" data-modal="login">Log in</button>
+				<button class="button button-dark" data-modal="signup">Get started <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+			</div>
+		</div>
+	</header>
+
+	<main id="home">
+		<section class="hero" aria-labelledby="hero-title">
+			<img class="hero-photo" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=2000&q=85" alt="Woman practicing a gentle yoga stretch outdoors">
+			<div class="wrap hero-inner">
+				<div class="hero-copy">
+					<span class="eyebrow">Your health, in your hands</span>
+					<h1 id="hero-title">A healthier you, at your own pace.</h1>
+					<p>Little choices add up. Bring your everyday health plans, reminders, and support together in one thoughtful place.</p>
+					<div class="hero-buttons">
+						<button class="button button-lime" data-modal="plan">Build my health plan <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+						<a class="text-button" href="#tools">Explore the toolkit <svg viewBox="0 0 24 24" fill="none"><path d="m7 10 5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+					</div>
+				</div>
+				<aside class="today-card" aria-label="Example daily health snapshot">
+					<div class="today-head"><span>Your day, your way</span><span class="sun-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span></div>
+					<h2>A little progress, daily.</h2>
+					<div class="daily-progress"><div class="progress-ring"><span>3/5</span></div><div class="progress-label"><b>Care moments done</b><small>You're finding your rhythm.</small></div></div>
+					<div class="next-step"><span class="next-step-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.36-6.36-2.12 2.12m-8.48 8.48-2.12 2.12m12.72 0-2.12-2.12M7.76 7.76 5.64 5.64" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/></svg></span><span>Next up: a 10-minute reset</span></div>
+				</aside>
+			</div>
+		</section>
+
+		<div class="wrap trust-row" id="about">
+			<div class="trust-copy"><strong>Care that meets you where you are.</strong> No perfect days required.</div>
+			<div class="trust-points">
+				<span class="trust-point"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Private by design</span>
+				<span class="trust-point"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z" stroke="currentColor" stroke-width="1.7"/></svg>Built around you</span>
+				<span class="trust-point"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18m9-9H3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/></svg>Small steps count</span>
+			</div>
+		</div>
+
+		<section class="section" id="tools">
+			<div class="wrap">
+				<div class="section-head">
+					<div><div class="section-kicker">A toolkit for real life</div><h2 class="section-title">Everything that helps you feel well.</h2></div>
+					<p class="section-intro">One calm home for the routines and details that make looking after yourself a little easier. Choose a tool to see how it works.</p>
+				</div>
+				<div class="feature-grid">
+					<article class="feature" data-open="assistant"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3a8 8 0 0 0-8 8v2a3 3 0 0 0 3 3h1v-6H7a5 5 0 0 1 10 0h-1v6h1a3 3 0 0 0 3-3v-2a8 8 0 0 0-8-8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 16c-.6 2-2.2 3-5 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="feature-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Your personal health assistant</h3><p>Get everyday guidance, find your next step, and make sense of your wellness routines.</p></article>
+					<article class="feature" data-open="trip"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20V6.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 4v13.5m6-11V20" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5c1.1 0 2 .9 2 2 0 1.5-2 3.5-2 3.5s-2-2-2-3.5c0-1.1.9-2 2-2Z" fill="currentColor"/></svg></span><span class="feature-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Personalized trip planner</h3><p>Plan nourishing getaways with activity ideas, accessible routes, and room for rest.</p></article>
+					<article class="feature" data-open="meal"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 12h18M5 12a7 7 0 0 0 14 0M12 5V3m-4 3-1-2m9 4 1-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M6 19h12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="feature-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Flexible meal planner</h3><p>Find balanced meal inspiration shaped around your preferences, schedule, and goals.</p></article>
+					<article class="feature" data-open="medicine"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="m8.5 4.5 11 11a4.24 4.24 0 0 1-6 6l-11-11a4.24 4.24 0 0 1 6-6Z" stroke="currentColor" stroke-width="1.7"/><path d="m7 13 6-6" stroke="currentColor" stroke-width="1.7"/><path d="M16 3v4m-2-2h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="feature-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Medicine &amp; supplement tracker</h3><p>Keep schedules, refill reminders, and dose check-ins together in one simple view.</p></article>
+					<article class="feature" data-open="movement"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M5 16.5 8.5 13l3 2.5L19 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h4v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 21h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="feature-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Movement, sleep &amp; hydration</h3><p>Notice your patterns and build gentle daily habits with progress you can actually use.</p></article>
+					<article class="feature" data-open="care"><div class="feature-top"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 3v4m8-4v4M4 10h16m-11 4h6m-6 3h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="feature-arrow"><svg viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><h3>Appointments &amp; health records</h3><p>Prepare for visits, keep key notes organized, and remember the questions you want to ask.</p></article>
+				</div>
+			</div>
+		</section>
+
+		<section class="assistant-band" id="assistant">
+			<div class="wrap assistant-layout">
+				<div class="assistant-copy"><div class="section-kicker">Here when you need a nudge</div><h2>A helpful place to start, whenever you need it.</h2><p>Ask about building a routine, planning a nourishing week, or making a health goal feel more manageable. Your assistant helps with everyday wellness, not diagnosis or urgent care.</p><button class="button button-dark" data-modal="signup">Meet your assistant <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="assistant-note"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4m0 3h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Not a substitute for professional medical advice.</div></div>
+				<div class="chatbox" aria-label="Try the wellness assistant demo">
+					<div class="chat-head"><span class="chat-avatar"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4-7-9.5A4.5 4.5 0 0 1 12 8a4.5 4.5 0 0 1 7 2.5C19 16 12 20 12 20Z" stroke="currentColor" stroke-width="1.7"/><path d="M8 12h2l1-2 2 4 1-2h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><div class="chat-title">Carefit assistant</div><div class="chat-status">A small demo, just for you</div></div><span class="online-dot"></span></div>
+					<div class="chat-messages" id="chat-messages" aria-live="polite"><div class="message">Hi there. What would make today feel a little healthier?</div></div>
+					<div class="chat-controls"><div class="suggestions"><button class="suggestion" data-prompt="Help me plan a balanced week">Plan my week</button><button class="suggestion" data-prompt="I need a gentle movement idea">Gentle movement</button><button class="suggestion" data-prompt="Help me build a morning routine">A morning routine</button></div><form class="chat-form" id="chat-form"><input id="chat-input" aria-label="Message the wellness assistant" placeholder="Ask about a wellness goal..." autocomplete="off"><button class="send-button" aria-label="Send message"><svg viewBox="0 0 24 24" fill="none"><path d="m21 3-7.5 18-3.5-7-7-3.5L21 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 14 21 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button></form></div>
+				</div>
+			</div>
+		</section>
+
+		<section class="bottom-cta">
+			<div class="wrap cta-row"><div><h2>Make room for feeling better.</h2><p>Start with one small step. Your plan can grow with you.</p></div><button class="button button-lime" data-modal="signup">Create your free account <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+		</section>
+	</main>
+	<footer><div class="wrap footer-row"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7.5-4.35-7.5-10.1A4.35 4.35 0 0 1 12 7.25a4.35 4.35 0 0 1 7.5 2.65C19.5 15.65 12 20 12 20Z" stroke="currentColor" stroke-width="1.8"/></svg></span>Carefit</a><span>Small steps. More supported days.</span><div class="footer-links"><a href="#tools">Features</a><a href="#assistant">Assistant</a><button class="login-link" data-modal="login" style="color:inherit;padding:0">Log in</button></div></div></footer>
+
+	<div class="modal-backdrop" id="modal-backdrop" role="presentation">
+		<section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+			<button class="modal-close" id="modal-close" aria-label="Close dialog"><svg viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+			<div id="modal-content"></div>
+		</section>
+	</div>
+
+	<script>
+		const backdrop = document.getElementById('modal-backdrop');
+		const modalContent = document.getElementById('modal-content');
+		const modalCopy = {
+			login: { title: 'Welcome back.', description: 'Log in to pick up where your health routine left off.', button: 'Log in', fields: [['Email address', 'email', 'you@example.com'], ['Password', 'password', 'Your password']] },
+			signup: { title: 'Start with what matters to you.', description: 'Create your Carefit account and make a little room for your wellbeing.', button: 'Create my account', fields: [['Your name', 'text', 'First name'], ['Email address', 'email', 'you@example.com'], ['Create a password', 'password', 'At least 8 characters']] }
+		};
+		const featureCopy = {
+			assistant: ['Your personal health assistant', 'Get supportive ideas for everyday wellbeing, routines, and next steps. For symptoms, diagnosis, or urgent concerns, connect with a qualified healthcare professional.'],
+			trip: ['Personalized trip planner', 'Choose your pace, interests, and accessibility needs to shape a trip with restorative activities, meal stops, and downtime.'],
+			meal: ['Flexible meal planner', 'Set your food preferences, schedule, and goals to get meal inspiration and a practical grocery list.'],
+			medicine: ['Medicine & supplement tracker', 'Keep your own medication schedule and refill reminders organized. Always follow the instructions from your clinician or pharmacist.'],
+			movement: ['Movement, sleep & hydration', 'Set small personal goals, check in on your habits, and notice the routines that help you feel your best.'],
+			care: ['Appointments & health records', 'Keep visit dates, personal notes, and questions together so you can feel prepared for your next conversation with a care professional.']
+		};
+		function closeModal() { backdrop.classList.remove('open'); document.body.style.overflow = ''; }
+		function openModal(kind) {
+			if (modalCopy[kind]) {
+				const item = modalCopy[kind];
+				modalContent.innerHTML = `<span class="section-kicker">Carefit account</span><h2 id="modal-title">${item.title}</h2><p>${item.description}</p><form class="modal-form" id="account-form">${item.fields.map(([label, type, placeholder]) => `<label><span class="field-label">${label}</span><input required type="${type}" placeholder="${placeholder}" ${type === 'password' ? 'minlength="8"' : ''}></label>`).join('')}<button class="button button-dark" type="submit">${item.button}</button><div class="form-message" id="form-message" aria-live="polite"></div></form>`;
+				document.getElementById('account-form').addEventListener('submit', event => { event.preventDefault(); document.getElementById('form-message').textContent = 'Your demo account is ready. Account services will be connected here.'; });
+			} else if (kind === 'plan') {
+				modalContent.innerHTML = `<span class="section-kicker">A plan that fits you</span><h2 id="modal-title">Where would you like to begin?</h2><p>Pick a focus and we’ll sketch a gentle starting point for your week.</p><form class="modal-form" id="plan-form"><label><span class="field-label">Your focus</span><select id="plan-focus"><option>More movement</option><option>Balanced meals</option><option>Better sleep</option><option>Less stress</option><option>Remember my medicines</option></select></label><label><span class="field-label">Time you can set aside</span><select id="plan-time"><option>10 minutes a day</option><option>20 minutes a day</option><option>A few times a week</option></select></label><button class="button button-dark" type="submit">Make my starter plan</button><div class="form-message" id="form-message" aria-live="polite"></div></form>`;
+				document.getElementById('plan-form').addEventListener('submit', event => { event.preventDefault(); const focus = document.getElementById('plan-focus').value.toLowerCase(); const time = document.getElementById('plan-time').value; document.getElementById('form-message').textContent = `Your ${time.toLowerCase()} starter plan is ready: begin with one small ${focus} check-in today, then review how it felt at the end of the week.`; });
+			} else {
+				const [title, description] = featureCopy[kind];
+				modalContent.innerHTML = `<span class="section-kicker">Carefit toolkit</span><h2 id="modal-title">${title}</h2><p>${description}</p><div class="feature-detail"><strong>Designed to work around you.</strong><br>Choose your preferences, keep what helps, and adjust your plan whenever life changes.</div><button class="button button-dark" data-modal="signup" style="margin-top:18px">Get started</button>`;
+				modalContent.querySelector('[data-modal="signup"]').addEventListener('click', () => openModal('signup'));
+			}
+			backdrop.classList.add('open'); document.body.style.overflow = 'hidden';
+			const firstInput = modalContent.querySelector('input, select'); if (firstInput) firstInput.focus();
+			document.getElementById('modal-close').focus();
+		}
+		document.querySelectorAll('[data-modal]').forEach(button => button.addEventListener('click', () => openModal(button.dataset.modal)));
+		document.querySelectorAll('[data-open]').forEach(card => { card.tabIndex = 0; card.setAttribute('role', 'button'); card.setAttribute('aria-label', `Learn about ${card.querySelector('h3').textContent}`); card.addEventListener('click', () => openModal(card.dataset.open)); card.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openModal(card.dataset.open); } }); });
+		document.getElementById('modal-close').addEventListener('click', closeModal);
+		backdrop.addEventListener('click', event => { if (event.target === backdrop) closeModal(); });
+		document.addEventListener('keydown', event => { if (event.key === 'Escape') closeModal(); });
+
+		const messages = document.getElementById('chat-messages');
+		function assistantReply(text) {
+			const normalized = text.toLowerCase();
+			if (normalized.includes('meal') || normalized.includes('week') || normalized.includes('food')) return 'Try choosing two easy breakfasts and a few mix-and-match lunches for the week. Leave a couple of open slots for whatever sounds good that day.';
+			if (normalized.includes('move') || normalized.includes('exercise') || normalized.includes('walk')) return 'A short walk, a few gentle stretches, or standing up between tasks can all count. Pick the option that feels comfortable for your body today.';
+			if (normalized.includes('morning') || normalized.includes('routine')) return 'Keep it tiny: drink some water, get a little daylight, and choose one priority for the day. You can add more if it starts to feel natural.';
+			if (normalized.includes('sleep') || normalized.includes('rest')) return 'A steady wind-down cue can help: dim the lights, put your phone aside, and try a quiet activity before bed. Small, repeatable steps matter.';
+			return 'That sounds like a good place to start. Break it into one small action you can try today, then notice how it felt. For medical questions, check in with a qualified health professional.';
+		}
+		function sendMessage(text) {
+			if (!text.trim()) return;
+			const userMessage = document.createElement('div'); userMessage.className = 'message user'; userMessage.textContent = text.trim(); messages.append(userMessage);
+			const reply = document.createElement('div'); reply.className = 'message'; reply.textContent = assistantReply(text); messages.append(reply); messages.scrollTop = messages.scrollHeight;
+		}
+		document.getElementById('chat-form').addEventListener('submit', event => { event.preventDefault(); const input = document.getElementById('chat-input'); sendMessage(input.value); input.value = ''; });
+		document.querySelectorAll('[data-prompt]').forEach(button => button.addEventListener('click', () => sendMessage(button.dataset.prompt)));
+	</script>
+</body>
+</html>
